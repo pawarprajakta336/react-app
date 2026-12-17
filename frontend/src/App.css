@@ -1,0 +1,684 @@
+/* =========================
+   Application Layout
+========================= */
+
+.app {
+  min-height: 100vh;
+}
+
+.main-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.app-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.app-card h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.app-card p {
+  color: #64748b;
+}
+
+/* =========================
+   Header
+========================= */
+
+.app-header {
+  background-color: #312080;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-nav a {
+  color: white;
+  font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.header-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+/* =========================
+   Counter
+========================= */
+
+.counter-section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.counter-value {
+  font-size: 38px;
+  font-weight: 700;
+  color: #312080;
+  margin-bottom: 16px;
+}
+
+.counter-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   Reusable Buttons
+========================= */
+
+.btn {
+  padding: 10px 18px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #312080;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #4338ca;
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.btn-secondary:hover {
+  background-color: #cbd5e1;
+}
+
+.btn-outline {
+  background-color: white;
+  color: #312080;
+  border-color: #312080;
+}
+
+.btn-outline:hover {
+  background-color: #f5f3ff;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #b91c1c;
+}
+
+/* =========================
+   Posts Management
+========================= */
+
+.posts-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.posts-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.posts-heading h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.posts-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* =========================
+   Statistics Card
+========================= */
+
+.posts-stats {
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 10px;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+  width: 220px;
+}
+
+.posts-stats p {
+  font-size: 14px;
+  color: #6d28d9;
+}
+
+.posts-stats h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #460580;
+}
+
+/* =========================
+   Posts Table
+========================= */
+
+.posts-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.posts-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+.posts-table th {
+  background-color: #460580;
+  color: #ffffff;
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.posts-table td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.posts-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.posts-table tbody tr:hover {
+  background-color: #f5f3ff;
+}
+
+.posts-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.posts-table td:first-child {
+  width: 70px;
+  color: #64748b;
+}
+
+.posts-table td:nth-child(2) {
+  width: 28%;
+  font-weight: 600;
+}
+
+.posts-table td:nth-child(3) {
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   Post Status
+========================= */
+
+.status-published,
+.status-draft {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-published {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-draft {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+  .posts-section {
+    padding: 16px;
+  }
+
+  .posts-heading {
+    flex-wrap: wrap;
+  }
+
+  .posts-stats {
+    width: 100%;
+  }
+}
+
+/* =========================
+   Posts Action Buttons
+========================= */
+
+.posts-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   Post Form
+========================= */
+
+.post-form-card {
+  background-color: #faf8ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 25px;
+}
+
+.post-form-card h3 {
+  font-size: 20px;
+  color: #460580;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background-color: white;
+  color: #1e293b;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-actions,
+.form-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.form-toolbar {
+  margin-bottom: 12px;
+}
+
+/* =========================
+   Optimistic Update
+========================= */
+
+.posts-table .optimistic-row {
+  background-color: #fffbeb;
+  opacity: 0.75;
+}
+
+.saving-label {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 11px;
+}
+
+/* =========================
+   Error Message
+========================= */
+
+.error-message {
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .post-form-card {
+    padding: 16px;
+  }
+}
+
+/* =========================
+   Statistics Cards
+========================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stats-grid .posts-stats {
+  width: 100%;
+  margin-bottom: 0;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.total-stats {
+  background-color: #f5f3ff;
+  border-color: #ddd6fe;
+}
+
+.total-stats p,
+.total-stats h3 {
+  color: #460580;
+}
+
+.published-stats {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.published-stats p,
+.published-stats h3 {
+  color: #166534;
+}
+
+.draft-stats {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.draft-stats p,
+.draft-stats h3 {
+  color: #92400e;
+}
+
+
+/* =========================
+   Search and Filter
+========================= */
+
+.post-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.filter-group input,
+.filter-group select,
+.pagination select {
+  width: 100%;
+  padding: 11px 14px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  color: #334155;
+  outline: none;
+}
+
+.filter-group input:focus,
+.filter-group select:focus,
+.pagination select:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+
+/* =========================
+   Table Action Buttons
+========================= */
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 7px 12px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.btn-edit {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+
+.btn-edit:hover {
+  background-color: #ddd6fe;
+}
+
+.btn-delete {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.btn-delete:hover {
+  background-color: #fecaca;
+}
+
+.posts-table th:last-child {
+  min-width: 145px;
+}
+
+
+/* =========================
+   Pagination
+========================= */
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.pagination-info {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pagination-controls select {
+  width: auto;
+}
+
+.pagination-controls span {
+  padding: 0 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pagination-controls button {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .post-filters {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pagination-controls {
+    flex-wrap: wrap;
+  }
+}
+
+.timer-card {
+  background: #ffffff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.timer-card h1 {
+  color: #460580;
+  font-size: 36px;
+  margin-top: 15px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #460580;
+  color: white;
+  padding: 20px 30px;
+}
+
+.navigation {
+  display: flex;
+  gap: 15px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.navigation a:hover {
+  background: #6b21a8;
+}
+
+.navigation a.active {
+  background: white;
+  color: #460580;
+  font-weight: bold;
+}
